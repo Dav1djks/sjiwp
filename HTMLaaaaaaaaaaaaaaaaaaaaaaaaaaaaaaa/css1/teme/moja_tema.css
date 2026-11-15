@@ -1,0 +1,48 @@
+body {
+    background-color: #f859e31c;
+    color: lemonchiffon;
+    font-family: "Segoe UI Semibold",  sans-serif,serif;
+    margin: 40px;
+}
+
+h1 {
+    color: #9dff0065;
+    font-size: 42px;
+    a:hover;
+}
+
+h2 {
+    color: #bcfdffbe;
+    border-bottom: 2px solid #ffee00;
+}
+
+a {
+    color: #ff9e9ead;
+}
+a:hover{
+    transform: rotate(91deg);
+    color:lemonchiffon;
+}
+
+img {
+    border: 50px solid #fffda4a6;
+    border-radius: 90px;
+}
+
+table {
+    border-collapse: collapse;
+    
+}
+
+th {
+    background-color: #ff57e9;
+    color: #3c726bbb;
+}
+
+td {
+    background-color: #1f2f55;
+    border: 8px solid rgb(210, 255, 105);
+}
+caption{
+    font-style: italic;
+}
