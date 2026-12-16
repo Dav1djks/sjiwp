@@ -30,6 +30,8 @@ article {
     padding: 15px 25px;
     margin-bottom: 20px;
     border-left: 6px solid #a7c957;
+    margin-top: 20px;
+    box-shadow: 0 2px 6px rgba(5, 17, 0, 0.1);
 }
 
 article h2 {
