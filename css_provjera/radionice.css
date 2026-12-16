@@ -43,7 +43,7 @@ nav a {/*imao viška >*/
 
 main {
     max-width: 700px;
-    margin: 30px 300px;/*nedostajao px, loše postavljena margina*/
+    margin: 30px auto;/*nedostajao px, loše postavljena margina*/
     padding: 0 20px;
     
 }
